@@ -197,3 +197,11 @@ Each subdirectory contains:
   - keep the _reference/_ directory if you want to search for the same fused gene pair
   - remove or rename the _fusion/_ directory
   - remove or rename the _graphical_output/_ directory
+
+
+## How to cite
+
+If you use CircFusion for your analysis, please add the following citation to your references:
+
+_Dal Molin A, Tretti Parenzan C, Gaffo E, Borin C, Boldrin E, Meyer LH, te Kronnie G, Bresolin S, Bortoluzzi S, Discovery of fusion circular RNAs in leukemia with KMT2A::AFF1 rearrangements by the new software CircFusion, Brief Bioinform. 2022 Dec 30;bbac589._
+
